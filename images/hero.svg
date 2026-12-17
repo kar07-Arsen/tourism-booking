@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1f2a"/>
+      <stop offset="55%" stop-color="#123a4a"/>
+      <stop offset="100%" stop-color="#1d5b6b"/>
+    </linearGradient>
+    <linearGradient id="snow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#cfe3ea"/>
+    </linearGradient>
+    <linearGradient id="rock" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3b5561"/>
+      <stop offset="100%" stop-color="#1d2f38"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="600" fill="url(#sky)"/>
+  <circle cx="1250" cy="140" r="70" fill="#f5e6b8" opacity="0.85"/>
+  <g opacity="0.95">
+    <polygon points="0,600 320,220 560,420 780,180 1100,600" fill="url(#rock)"/>
+    <polygon points="320,220 420,320 300,340 240,300" fill="url(#snow)" opacity="0.95"/>
+    <polygon points="780,180 900,330 760,340 690,290" fill="url(#snow)" opacity="0.95"/>
+  </g>
+  <g opacity="0.9">
+    <polygon points="900,600 1200,260 1450,470 1600,340 1600,600" fill="url(#rock)"/>
+    <polygon points="1200,260 1300,370 1170,380 1120,340" fill="url(#snow)" opacity="0.95"/>
+  </g>
+  <polygon points="0,600 0,470 400,430 800,480 1200,440 1600,500 1600,600" fill="#0e2a22" opacity="0.9"/>
+</svg>

@@ -1,4 +1,3 @@
-// Легенда: туристический комплекс «Эльбрусский приют» (КБР, Приэльбрусье)
 const CABINS = [
   {
     id: 1,
@@ -6,7 +5,7 @@ const CABINS = [
     description: "Уютный сруб в Баксанском ущелье с видом на заснеженные вершины. Баня на дровах, завтрак из местных продуктов (хычины, айран) включён в стоимость.",
     capacity: 2,
     price_per_night: 5500,
-    image_url: "https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?w=800"
+    image_url: "images/cabin-1.svg"
   },
   {
     id: 2,
@@ -14,7 +13,7 @@ const CABINS = [
     description: "Просторный дом для семьи: печь-буржуйка, терраса с мангалом, панорамные окна на Эльбрус. В стоимость входит растопка бани и дрова.",
     capacity: 4,
     price_per_night: 7000,
-    image_url: "https://images.unsplash.com/photo-1510798831971-661eb04b3739?w=800"
+    image_url: "images/cabin-2.svg"
   },
   {
     id: 3,
@@ -22,7 +21,7 @@ const CABINS = [
     description: "Двухэтажный терем для большой компании: 3 спальни, кухня, вид на реку Баксан. Включён завтрак и трансфер от поляны Азау.",
     capacity: 6,
     price_per_night: 9500,
-    image_url: "https://images.unsplash.com/photo-1587061949409-02df41d5e562?w=800"
+    image_url: "images/cabin-3.svg"
   }
 ];
 
@@ -32,20 +31,20 @@ const SERVICES = [
     name: "Джип-тур к Чегемским водопадам",
     description: "Продолжительность 4 часа, внедорожник с водителем, включён горячий чай и перекус. Уровень сложности: средний.",
     price: 2800,
-    image_url: "https://images.unsplash.com/photo-1533587851505-d119e13fa0d7?w=800"
+    image_url: "images/service-1.svg"
   },
   {
     id: 2,
     name: "Подъём на Эльбрус (канатная дорога)",
     description: "Подъём до станции «Гарабаши» (3847 м), сопровождение гида, страховка. Уровень сложности: средний.",
     price: 3500,
-    image_url: "https://images.unsplash.com/photo-1551632811-561732d1e306?w=800"
+    image_url: "images/service-2.svg"
   },
   {
     id: 3,
     name: "Конная прогулка по Баксанскому ущелью",
     description: "2 часа по горным тропам с инструктором. Подходит для начинающих, включена экипировка.",
     price: 2000,
-    image_url: "https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?w=800"
+    image_url: "images/service-3.svg"
   }
 ];

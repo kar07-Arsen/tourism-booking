@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="c1sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1b3d4d"/>
+      <stop offset="100%" stop-color="#3f6f7f"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#c1sky)"/>
+  <polygon points="0,500 200,210 360,360 520,180 800,500" fill="#24404c"/>
+  <polygon points="200,210 280,290 180,300 140,270" fill="#eaf4f7"/>
+  <polygon points="520,180 620,300 500,300 460,260" fill="#eaf4f7"/>
+  <rect x="0" y="400" width="800" height="100" fill="#0e2a22"/>
+  <g>
+    <rect x="250" y="300" width="300" height="130" fill="#5b3a22"/>
+    <polygon points="230,300 400,210 570,300" fill="#3a2414"/>
+    <rect x="380" y="350" width="50" height="80" fill="#2a1a0f"/>
+    <rect x="290" y="340" width="45" height="45" fill="#f5d98b"/>
+    <rect x="470" y="340" width="45" height="45" fill="#f5d98b"/>
+  </g>
+  <g fill="#eaf4f7" opacity="0.8">
+    <circle cx="120" cy="120" r="3"/><circle cx="220" cy="80" r="2"/><circle cx="640" cy="100" r="3"/>
+    <circle cx="700" cy="180" r="2"/><circle cx="80" cy="200" r="2"/>
+  </g>
+</svg>

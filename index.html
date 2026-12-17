@@ -8,41 +8,59 @@
 </head>
 <body>
   <header>
-    <h1>Эльбрусский приют</h1>
-    <nav>
-      <a href="index.html" class="active">Главная</a>
-      <a href="cabins.html">Домики</a>
-      <a href="services.html">Услуги</a>
-    </nav>
+    <div class="header-inner">
+      <div class="brand">
+        <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M2 26L12 8L18 18L22 12L30 26H2Z" fill="#e7f6ee"/>
+          <path d="M12 8L15.5 14L11 14L9 11L12 8Z" fill="#d4a017"/>
+        </svg>
+        Эльбрусский приют
+      </div>
+      <nav>
+        <a href="index.html" class="active">Главная</a>
+        <a href="cabins.html">Домики</a>
+        <a href="services.html">Услуги</a>
+      </nav>
+    </div>
   </header>
 
   <main>
     <section class="hero">
-      <h2>Добро пожаловать в Приэльбрусье</h2>
-      <p>
-        Туристический комплекс в Кабардино-Балкарии. Уютные домики в Баксанском ущелье,
-        баня на дровах, джип-туры к Чегемским водопадам и подъём на Эльбрус.
-        Бронируйте онлайн — без звонков и двойных броней.
-      </p>
+      <img src="images/hero.svg" alt="Горы КБР">
+      <div class="hero-content">
+        <h2>Отдых в Приэльбрусье без звонков и двойных броней</h2>
+        <p>
+          Домики в Баксанском ущелье, баня на дровах, хычины и айран на завтрак,
+          джип-туры к Чегемским водопадам и подъём на Эльбрус. Онлайн-бронирование
+          с автоматической проверкой дат.
+        </p>
+      </div>
     </section>
 
     <h2 class="section-title">Почему у нас</h2>
+    <p class="section-sub">Комплекс в Кабардино-Балкарии, Приэльбрусье.</p>
     <div class="grid">
-      <div class="card"><div class="card-body">
-        <span class="badge">Онлайн-бронь</span>
-        <h3>Без двойных броней</h3>
-        <p class="meta">Система автоматически проверяет занятость дат и не даёт забронировать занятый период.</p>
-      </div></div>
-      <div class="card"><div class="card-body">
-        <span class="badge">КБР</span>
-        <h3>Местный колорит</h3>
-        <p class="meta">Хычины и айран на завтрак, баня на дровах, виды на Эльбрус и Чегемские водопады.</p>
-      </div></div>
-      <div class="card"><div class="card-body">
-        <span class="badge">Услуги</span>
-        <h3>Активности рядом</h3>
-        <p class="meta">Джип-туры, канатная дорога на Эльбрус, конные прогулки по ущелью.</p>
-      </div></div>
+      <div class="card">
+        <div class="card-body">
+          <span class="badge">Онлайн-бронь</span>
+          <h3>Без двойных броней</h3>
+          <p class="meta">Система проверяет занятость дат и блокирует пересечения автоматически.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-body">
+          <span class="badge">КБР</span>
+          <h3>Местный колорит</h3>
+          <p class="meta">Хычины, айран, баня на дровах, виды на Эльбрус и Чегемские водопады.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-body">
+          <span class="badge">Активности</span>
+          <h3>Услуги рядом</h3>
+          <p class="meta">Джип-туры, канатная дорога на Эльбрус, конные прогулки по ущелью.</p>
+        </div>
+      </div>
     </div>
 
     <div style="margin-top:24px; display:flex; gap:12px; flex-wrap:wrap;">
@@ -51,6 +69,6 @@
     </div>
   </main>
 
-  <footer>© Эльбрусский приют, КБР — учебный проект</footer>
+  <footer>© Эльбрусский приют, КБР — учебный проект по дисциплине «Backend»</footer>
 </body>
 </html>

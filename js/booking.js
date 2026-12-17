@@ -25,22 +25,19 @@ if (!cabin) {
   const summary = document.getElementById("summary");
   const submitBtn = document.getElementById("submit-btn");
   const form = document.getElementById("booking-form");
-  const result = document.getElementById("result");
   const myBookings = document.getElementById("my-bookings");
 
   const today = new Date().toISOString().split("T")[0];
   checkIn.min = today;
   checkOut.min = today;
 
-  // Бонус: блокируем занятые даты для этого домика
   const bookedDates = getBookedDates(cabin.id);
   function blockBooked(input) {
-    input.addEventListener("input", () => {
+    input.addEventListener("change", () => {
       if (bookedDates.has(input.value)) {
         input.setCustomValidity("Эта дата уже занята");
         input.reportValidity();
         input.value = "";
-      } else {
         input.setCustomValidity("");
       }
     });
@@ -77,7 +74,6 @@ if (!cabin) {
   checkOut.addEventListener("change", updateSummary);
   updateSummary();
 
-  // Маска телефона
   const phoneInput = document.getElementById("guest-phone");
   phoneInput.addEventListener("input", e => {
     let digits = e.target.value.replace(/\D/g, "");
@@ -143,8 +139,7 @@ if (!cabin) {
 
       submitBtn.textContent = originalText;
       const dateStr = new Date(checkIn.value).toLocaleDateString("ru-RU", { day: "numeric", month: "long" });
-      result.innerHTML = `<div class="success-box">Бронь подтверждена! Ждем вас ${dateStr}.</div>`;
-      showToast("Бронь успешно создана", "success");
+      showToast(`Бронь подтверждена! Ждем вас ${dateStr}.`, "success");
 
       form.reset();
       summary.style.display = "none";
@@ -156,7 +151,7 @@ if (!cabin) {
   function updateMyBookings() {
     const bookings = getBookings().filter(b => b.cabin_id === cabin.id);
     if (!bookings.length) {
-      myBookings.innerHTML = `<p class="meta" style="color:#475569;">Пока нет броней для этого домика.</p>`;
+      myBookings.innerHTML = `<p class="section-sub">Пока нет броней для этого домика.</p>`;
       return;
     }
     myBookings.innerHTML = bookings.map(b => `

@@ -8,19 +8,27 @@
 </head>
 <body>
   <header>
-    <h1>Эльбрусский приют</h1>
-    <nav>
-      <a href="index.html">Главная</a>
-      <a href="cabins.html">Домики</a>
-      <a href="services.html">Услуги</a>
-    </nav>
+    <div class="header-inner">
+      <div class="brand">
+        <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M2 26L12 8L18 18L22 12L30 26H2Z" fill="#e7f6ee"/>
+          <path d="M12 8L15.5 14L11 14L9 11L12 8Z" fill="#d4a017"/>
+        </svg>
+        Эльбрусский приют
+      </div>
+      <nav>
+        <a href="index.html">Главная</a>
+        <a href="cabins.html">Домики</a>
+        <a href="services.html">Услуги</a>
+      </nav>
+    </div>
   </header>
 
   <main>
     <h2 id="cabin-name" class="section-title">Бронирование</h2>
-    <p id="cabin-info" class="meta" style="color:#475569;margin-bottom:18px;"></p>
+    <p id="cabin-info" class="section-sub"></p>
 
-    <form id="booking-form" class="booking-form">
+    <form id="booking-form" class="form-card">
       <div class="form-group">
         <label for="check-in">Дата заезда</label>
         <input type="date" id="check-in" required>
@@ -48,17 +56,15 @@
       <button type="submit" id="submit-btn" class="btn btn-block">Подтвердить бронирование</button>
     </form>
 
-    <div id="result"></div>
-
     <section class="booking-list">
-      <h3 class="section-title" style="font-size:1.05rem;">Ваши брони</h3>
+      <h3 class="section-title" style="font-size:1.05rem;">Ваши брони для этого домика</h3>
       <div id="my-bookings"></div>
     </section>
   </main>
 
   <div class="toast-wrap" id="toast-wrap"></div>
 
-  <footer>© Эльбрусский приют, КБР — учебный проект</footer>
+  <footer>© Эльбрусский приют, КБР — учебный проект по дисциплине «Backend»</footer>
 
   <script src="js/data.js"></script>
   <script src="js/storage.js"></script>

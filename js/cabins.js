@@ -4,7 +4,9 @@ CABINS.forEach(cabin => {
   const card = document.createElement("div");
   card.className = "card";
   card.innerHTML = `
-    <img src="${cabin.image_url}" alt="${cabin.name}">
+    <div class="card-media">
+      <img src="${cabin.image_url}" alt="${cabin.name}">
+    </div>
     <div class="card-body">
       <h3>${cabin.name}</h3>
       <p class="meta">${cabin.description}</p>

@@ -3,23 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Бронирование — Таёжный берег</title>
+  <title>Бронирование — Эльбрусский приют</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <header>
-    <h1>Таёжный берег</h1>
+    <h1>Эльбрусский приют</h1>
     <nav>
       <a href="index.html">Главная</a>
       <a href="cabins.html">Домики</a>
       <a href="services.html">Услуги</a>
     </nav>
   </header>
-  <main>
-    <h2 id="cabin-name">Бронирование</h2>
-    <p id="cabin-info" class="meta" style="margin-bottom:16px;"></p>
 
-    <form id="booking-form" style="max-width:480px;">
+  <main>
+    <h2 id="cabin-name" class="section-title">Бронирование</h2>
+    <p id="cabin-info" class="meta" style="color:#475569;margin-bottom:18px;"></p>
+
+    <form id="booking-form" class="booking-form">
       <div class="form-group">
         <label for="check-in">Дата заезда</label>
         <input type="date" id="check-in" required>
@@ -37,6 +38,7 @@
         <input type="text" id="guest-name" placeholder="Иван Иванов" required>
         <p id="name-error" class="error" style="display:none;"></p>
       </div>
+
       <div class="form-group">
         <label for="guest-phone">Телефон</label>
         <input type="tel" id="guest-phone" placeholder="+7 (999) 123-45-67" required>
@@ -47,7 +49,17 @@
     </form>
 
     <div id="result"></div>
+
+    <section class="booking-list">
+      <h3 class="section-title" style="font-size:1.05rem;">Ваши брони</h3>
+      <div id="my-bookings"></div>
+    </section>
   </main>
+
+  <div class="toast-wrap" id="toast-wrap"></div>
+
+  <footer>© Эльбрусский приют, КБР — учебный проект</footer>
+
   <script src="js/data.js"></script>
   <script src="js/storage.js"></script>
   <script src="js/booking.js"></script>

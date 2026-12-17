@@ -3,29 +3,54 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Таёжный берег — туристический комплекс</title>
+  <title>Эльбрусский приют — туристический комплекс, КБР</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <header>
-    <h1>Таёжный берег</h1>
+    <h1>Эльбрусский приют</h1>
     <nav>
-      <a href="index.html">Главная</a>
+      <a href="index.html" class="active">Главная</a>
       <a href="cabins.html">Домики</a>
       <a href="services.html">Услуги</a>
     </nav>
   </header>
+
   <main>
-    <h2>Добро пожаловать в «Таёжный берег»</h2>
-    <p style="margin-top:8px;">
-      Туристический комплекс в Республике Алтай. Уютные домики у Телецкого озера,
-      баня на дровах, джип-туры и прогулки на лошадях. Бронируйте онлайн —
-      без звонков и двойных броней.
-    </p>
-    <div style="margin-top:16px; display:flex; gap:12px; flex-wrap:wrap;">
+    <section class="hero">
+      <h2>Добро пожаловать в Приэльбрусье</h2>
+      <p>
+        Туристический комплекс в Кабардино-Балкарии. Уютные домики в Баксанском ущелье,
+        баня на дровах, джип-туры к Чегемским водопадам и подъём на Эльбрус.
+        Бронируйте онлайн — без звонков и двойных броней.
+      </p>
+    </section>
+
+    <h2 class="section-title">Почему у нас</h2>
+    <div class="grid">
+      <div class="card"><div class="card-body">
+        <span class="badge">Онлайн-бронь</span>
+        <h3>Без двойных броней</h3>
+        <p class="meta">Система автоматически проверяет занятость дат и не даёт забронировать занятый период.</p>
+      </div></div>
+      <div class="card"><div class="card-body">
+        <span class="badge">КБР</span>
+        <h3>Местный колорит</h3>
+        <p class="meta">Хычины и айран на завтрак, баня на дровах, виды на Эльбрус и Чегемские водопады.</p>
+      </div></div>
+      <div class="card"><div class="card-body">
+        <span class="badge">Услуги</span>
+        <h3>Активности рядом</h3>
+        <p class="meta">Джип-туры, канатная дорога на Эльбрус, конные прогулки по ущелью.</p>
+      </div></div>
+    </div>
+
+    <div style="margin-top:24px; display:flex; gap:12px; flex-wrap:wrap;">
       <a class="btn" href="cabins.html">Выбрать домик</a>
-      <a class="btn" href="services.html" style="background:#374151;">Посмотреть услуги</a>
+      <a class="btn btn-secondary" href="services.html">Посмотреть услуги</a>
     </div>
   </main>
+
+  <footer>© Эльбрусский приют, КБР — учебный проект</footer>
 </body>
 </html>

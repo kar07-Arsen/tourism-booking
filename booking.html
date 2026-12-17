@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Бронирование — Таёжный берег</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Таёжный берег</h1>
+    <nav>
+      <a href="index.html">Главная</a>
+      <a href="cabins.html">Домики</a>
+      <a href="services.html">Услуги</a>
+    </nav>
+  </header>
+  <main>
+    <h2 id="cabin-name">Бронирование</h2>
+    <p id="cabin-info" class="meta" style="margin-bottom:16px;"></p>
+
+    <form id="booking-form" style="max-width:480px;">
+      <div class="form-group">
+        <label for="check-in">Дата заезда</label>
+        <input type="date" id="check-in" required>
+      </div>
+      <div class="form-group">
+        <label for="check-out">Дата выезда</label>
+        <input type="date" id="check-out" required>
+      </div>
+      <p id="date-error" class="error" style="display:none;"></p>
+
+      <div class="summary" id="summary" style="display:none;"></div>
+
+      <div class="form-group">
+        <label for="guest-name">Имя гостя</label>
+        <input type="text" id="guest-name" placeholder="Иван Иванов" required>
+        <p id="name-error" class="error" style="display:none;"></p>
+      </div>
+      <div class="form-group">
+        <label for="guest-phone">Телефон</label>
+        <input type="tel" id="guest-phone" placeholder="+7 (999) 123-45-67" required>
+        <p id="phone-error" class="error" style="display:none;"></p>
+      </div>
+
+      <button type="submit" id="submit-btn" class="btn btn-block">Подтвердить бронирование</button>
+    </form>
+
+    <div id="result"></div>
+  </main>
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/booking.js"></script>
+</body>
+</html>
